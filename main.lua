@@ -52,19 +52,6 @@ TSBTab:CreateButton({
 NewTab:CreateSection("Script Blox Fruit Mới Nhất")
 
 NewTab:CreateButton({
-   Name = "Hermanos Hub (Loader mới nhất)",
-   Callback = function()
-      local success, err = pcall(function()
-         loadstring(game:HttpGet("https://raw.githubusercontent.com/hermanos-dev/hermanos-hub/refs/heads/main/Loader.lua"))()
-      end)
-      if success then
-         Rayfield:Notify({Title = "Thành Công", Content = "Đã kích hoạt Hermanos Hub!", Duration = 4})
-      else
-         Rayfield:Notify({Title = "Lỗi", Content = "Không thể tải Hermanos Hub: " .. tostring(err), Duration = 5})
-      end
-   end,
-})
-
 NewTab:CreateButton({
    Name = "Nana Hub (NanaXBanana)",
    Callback = function()
@@ -237,34 +224,15 @@ TopHubsTab:CreateButton({
 PvPTab:CreateSection("Script Chuyên PvP / Săn Bounty")
 
 PvPTab:CreateButton({
-   Name = "Zenith Hub (PvP & Auto Farm tổng hợp)",
+   Name = "hermanos (PvP & Auto Farm tổng hợp)",
    Callback = function()
       local success = pcall(function()
-         loadstring(game:HttpGet("https://raw.githubusercontent.com/ECLIPSE-HUB/BloxFruits/main/Zenith.lua"))()
+         loadstring(game:HttpGet("https://raw.githubusercontent.com/hermanos-dev/hermanos-hub/refs/heads/main/Loader.lua"))()
       end)
       if success then Rayfield:Notify({Title = "Thành Công", Content = "Đã mở Zenith Hub!", Duration = 4}) end
    end,
 })
 
-PvPTab:CreateButton({
-   Name = "Bounty Hub (Chuyên biệt tự động săn Bounty)",
-   Callback = function()
-      local success = pcall(function()
-         loadstring(game:HttpGet("https://raw.githubusercontent.com/TrashLua/BountyHub/main/Bounty.lua"))()
-      end)
-      if success then Rayfield:Notify({Title = "Thành Công", Content = "Đã mở Bounty Hub!", Duration = 4}) end
-   end,
-})
-
-PvPTab:CreateButton({
-   Name = "Astral Hub (PvP & Hỗ trợ Combat mạnh)",
-   Callback = function()
-      local success = pcall(function()
-         loadstring(game:HttpGet("https://raw.githubusercontent.com/OverHttp/Astral/main/Loader.lua"))()
-      end)
-      if success then Rayfield:Notify({Title = "Thành Công", Content = "Đã mở Astral Hub!", Duration = 4}) end
-   end,
-})
 
 --------------------------------------------------------------------------------
 -- TAB 5: TIỆN ÍCH & ANTI-AFK
