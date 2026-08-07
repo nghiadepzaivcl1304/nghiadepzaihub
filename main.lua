@@ -152,7 +152,7 @@ MainTab:CreateButton({
    Name = "Gravity Hub (Cực mạnh, mượt mà)",
    Callback = function()
       local success, err = pcall(function()
-         loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-GravityHub/Bloxruit/main/Gravity.lua"))()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/refs/heads/main/Main.lua"))()
       end)
       if success then
          Rayfield:Notify({Title = "Thành Công", Content = "Đã mở Gravity Hub!", Duration = 4})
